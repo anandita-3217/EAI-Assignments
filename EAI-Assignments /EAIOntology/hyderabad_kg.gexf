@@ -1,0 +1,398 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-14">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="1" title="relation" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="kind" type="string" />
+    </attributes>
+    <nodes>
+      <node id="Hyderabad" label="Hyderabad">
+        <attvalues>
+          <attvalue for="0" value="city" />
+        </attvalues>
+      </node>
+      <node id="BirlaMandir" label="BirlaMandir">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="religion" label="religion">
+        <attvalues>
+          <attvalue for="0" value="interest" />
+        </attvalues>
+      </node>
+      <node id="architecture" label="architecture">
+        <attvalues>
+          <attvalue for="0" value="interest" />
+        </attvalues>
+      </node>
+      <node id="ChowmahallaPalace" label="ChowmahallaPalace">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="history" label="history">
+        <attvalues>
+          <attvalue for="0" value="interest" />
+        </attvalues>
+      </node>
+      <node id="Charminar" label="Charminar">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="MeccaMasjidLaadBazaar" label="MeccaMasjidLaadBazaar">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="shopping" label="shopping">
+        <attvalues>
+          <attvalue for="0" value="interest" />
+        </attvalues>
+      </node>
+      <node id="SalarJungMuseum" label="SalarJungMuseum">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="art" label="art">
+        <attvalues>
+          <attvalue for="0" value="interest" />
+        </attvalues>
+      </node>
+      <node id="NizamJubileePavilion" label="NizamJubileePavilion">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="NehruZoo" label="NehruZoo">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="wildlife" label="wildlife">
+        <attvalues>
+          <attvalue for="0" value="interest" />
+        </attvalues>
+      </node>
+      <node id="nature" label="nature">
+        <attvalues>
+          <attvalue for="0" value="interest" />
+        </attvalues>
+      </node>
+      <node id="GolcondaFort" label="GolcondaFort">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="QutubShahiTombs" label="QutubShahiTombs">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="IMAXRoadKhairtabad" label="IMAXRoadKhairtabad">
+        <attvalues>
+          <attvalue for="0" value="attraction" />
+        </attvalues>
+      </node>
+      <node id="relaxation" label="relaxation">
+        <attvalues>
+          <attvalue for="0" value="interest" />
+        </attvalues>
+      </node>
+      <node id="HyderabadiBiryani" label="HyderabadiBiryani">
+        <attvalues>
+          <attvalue for="0" value="dish" />
+        </attvalues>
+      </node>
+      <node id="CorbansDryWhiteRiesling" label="CorbansDryWhiteRiesling">
+        <attvalues>
+          <attvalue for="0" value="wine" />
+        </attvalues>
+      </node>
+      <node id="VentanaCheninBlanc" label="VentanaCheninBlanc">
+        <attvalues>
+          <attvalue for="0" value="wine" />
+        </attvalues>
+      </node>
+      <node id="SchlossRothermelTrochenbierenausleseRiesling" label="SchlossRothermelTrochenbierenausleseRiesling">
+        <attvalues>
+          <attvalue for="0" value="wine" />
+        </attvalues>
+      </node>
+      <node id="VegetableBiryani" label="VegetableBiryani">
+        <attvalues>
+          <attvalue for="0" value="dish" />
+        </attvalues>
+      </node>
+      <node id="BancroftChardonnay" label="BancroftChardonnay">
+        <attvalues>
+          <attvalue for="0" value="wine" />
+        </attvalues>
+      </node>
+      <node id="CongressSpringsSemillon" label="CongressSpringsSemillon">
+        <attvalues>
+          <attvalue for="0" value="wine" />
+        </attvalues>
+      </node>
+      <node id="MirchiKaSalan" label="MirchiKaSalan">
+        <attvalues>
+          <attvalue for="0" value="dish" />
+        </attvalues>
+      </node>
+      <node id="WhitehallLanePrimavera" label="WhitehallLanePrimavera">
+        <attvalues>
+          <attvalue for="0" value="wine" />
+        </attvalues>
+      </node>
+      <node id="Haleem" label="Haleem">
+        <attvalues>
+          <attvalue for="0" value="dish" />
+        </attvalues>
+      </node>
+      <node id="DoubleKaMeetha" label="DoubleKaMeetha">
+        <attvalues>
+          <attvalue for="0" value="dish" />
+        </attvalues>
+      </node>
+      <node id="SchlossVolradTrochenbierenausleseRiesling" label="SchlossVolradTrochenbierenausleseRiesling">
+        <attvalues>
+          <attvalue for="0" value="wine" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Hyderabad" target="BirlaMandir" id="0" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="Hyderabad" target="ChowmahallaPalace" id="1" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="Hyderabad" target="Charminar" id="2" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="Hyderabad" target="MeccaMasjidLaadBazaar" id="3" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="Hyderabad" target="SalarJungMuseum" id="4" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="Hyderabad" target="NizamJubileePavilion" id="5" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="Hyderabad" target="NehruZoo" id="6" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="Hyderabad" target="GolcondaFort" id="7" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="Hyderabad" target="QutubShahiTombs" id="8" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="Hyderabad" target="IMAXRoadKhairtabad" id="9" label="hasAttraction">
+        <attvalues>
+          <attvalue for="1" value="hasAttraction" />
+        </attvalues>
+      </edge>
+      <edge source="BirlaMandir" target="religion" id="10" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="BirlaMandir" target="architecture" id="11" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="ChowmahallaPalace" target="architecture" id="12" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="ChowmahallaPalace" target="history" id="13" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="Charminar" target="architecture" id="14" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="Charminar" target="history" id="15" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="MeccaMasjidLaadBazaar" target="religion" id="16" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="MeccaMasjidLaadBazaar" target="shopping" id="17" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="MeccaMasjidLaadBazaar" target="history" id="18" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="SalarJungMuseum" target="history" id="19" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="SalarJungMuseum" target="art" id="20" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="NizamJubileePavilion" target="history" id="21" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="NizamJubileePavilion" target="art" id="22" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="NehruZoo" target="wildlife" id="23" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="NehruZoo" target="nature" id="24" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="GolcondaFort" target="architecture" id="25" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="GolcondaFort" target="history" id="26" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="QutubShahiTombs" target="architecture" id="27" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="QutubShahiTombs" target="history" id="28" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="IMAXRoadKhairtabad" target="relaxation" id="29" label="interest">
+        <attvalues>
+          <attvalue for="1" value="interest" />
+        </attvalues>
+      </edge>
+      <edge source="HyderabadiBiryani" target="CorbansDryWhiteRiesling" id="30" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="HyderabadiBiryani" target="VentanaCheninBlanc" id="31" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="HyderabadiBiryani" target="SchlossRothermelTrochenbierenausleseRiesling" id="32" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="VegetableBiryani" target="BancroftChardonnay" id="33" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="VegetableBiryani" target="CongressSpringsSemillon" id="34" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="VegetableBiryani" target="CorbansDryWhiteRiesling" id="35" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="MirchiKaSalan" target="CorbansDryWhiteRiesling" id="36" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="MirchiKaSalan" target="VentanaCheninBlanc" id="37" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="MirchiKaSalan" target="WhitehallLanePrimavera" id="38" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="Haleem" target="BancroftChardonnay" id="39" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="Haleem" target="CongressSpringsSemillon" id="40" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="Haleem" target="CorbansDryWhiteRiesling" id="41" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="DoubleKaMeetha" target="SchlossRothermelTrochenbierenausleseRiesling" id="42" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="DoubleKaMeetha" target="SchlossVolradTrochenbierenausleseRiesling" id="43" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+      <edge source="DoubleKaMeetha" target="WhitehallLanePrimavera" id="44" label="pairsWith">
+        <attvalues>
+          <attvalue for="1" value="pairsWith" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

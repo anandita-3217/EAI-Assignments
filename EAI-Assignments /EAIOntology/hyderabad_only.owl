@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:hf="https://example.org/hydfood/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/hydfood/GolcondaFort">
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hf:hours>
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</hf:fee>
+    <hf:note>Open 6 AM–6 PM (₹20 online / ₹25 offline); Light &amp; Sound show closed Mondays</hf:note>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <hf:interest>architecture</hf:interest>
+    <hf:interest>history</hf:interest>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/NizamJubileePavilion">
+    <hf:note>Nizam Museum, Purani Haveli; open 10 AM–5 PM (+₹150 camera fee)</hf:note>
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hf:interest>art</hf:interest>
+    <hf:interest>history</hf:interest>
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1.5</hf:hours>
+    <hf:closedOn>Friday</hf:closedOn>
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">125</hf:fee>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/SalarJungMuseum">
+    <hf:note>Open 10 AM–6 PM (ticket counter closes 5:15 PM); ₹100 includes mobile camera</hf:note>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">100</hf:fee>
+    <hf:interest>art</hf:interest>
+    <hf:interest>history</hf:interest>
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</hf:hours>
+    <hf:closedOn>Friday</hf:closedOn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/fee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/hydfood/Attraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/MirchiKaSalan">
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#CorbansDryWhiteRiesling"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhitehallLanePrimavera"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VentanaCheninBlanc"/>
+    <hf:diet>vegan</hf:diet>
+    <rdf:type rdf:resource="https://example.org/hydfood/Dish"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hf:spiceLevel>hot</hf:spiceLevel>
+    <hf:richness>light</hf:richness>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/interest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/hydfood/Attraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/DoubleKaMeetha">
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#WhitehallLanePrimavera"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#SchlossRothermelTrochenbierenausleseRiesling"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#SchlossVolradTrochenbierenausleseRiesling"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Dish"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hf:richness>rich</hf:richness>
+    <hf:diet>vegetarian</hf:diet>
+    <hf:spiceLevel>mild</hf:spiceLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/BirlaMandir">
+    <hf:interest>architecture</hf:interest>
+    <hf:interest>religion</hf:interest>
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hf:note>Open 7 AM–12 PM &amp; 3 PM–9 PM; phones/cameras go in lockers</hf:note>
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hf:fee>
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hf:hours>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/IMAXRoadKhairtabad">
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hf:fee>
+    <hf:note>Terminating point (Prasads IMAX / NTR Gardens / Hussain Sagar promenade)</hf:note>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hf:hours>
+    <hf:interest>relaxation</hf:interest>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/HyderabadiBiryani">
+    <hf:spiceLevel>hot</hf:spiceLevel>
+    <hf:diet>non-vegetarian</hf:diet>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#SchlossRothermelTrochenbierenausleseRiesling"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#CorbansDryWhiteRiesling"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#VentanaCheninBlanc"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Dish"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hf:richness>rich</hf:richness>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/closedOn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/hydfood/Attraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/richness">
+    <rdfs:domain rdf:resource="https://example.org/hydfood/Dish"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/IraniChai">
+    <rdf:type rdf:resource="https://example.org/hydfood/Dish"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hf:richness>light</hf:richness>
+    <hf:diet>vegetarian</hf:diet>
+    <hf:spiceLevel>mild</hf:spiceLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/NehruZoo">
+    <hf:interest>wildlife</hf:interest>
+    <hf:interest>nature</hf:interest>
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</hf:hours>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <hf:closedOn>Monday</hf:closedOn>
+    <hf:note>Open 8:30 AM–5 PM (winter closes 4 PM); online booking only; safari/buggy extra</hf:note>
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</hf:fee>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/Hyderabad">
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/SalarJungMuseum"/>
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/QutubShahiTombs"/>
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/NehruZoo"/>
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/GolcondaFort"/>
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/Charminar"/>
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/MeccaMasjidLaadBazaar"/>
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/BirlaMandir"/>
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/NizamJubileePavilion"/>
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/IMAXRoadKhairtabad"/>
+    <hf:hasAttraction rdf:resource="https://example.org/hydfood/ChowmahallaPalace"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/City"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/QutubShahiTombs">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1.5</hf:hours>
+    <hf:interest>architecture</hf:interest>
+    <hf:interest>history</hf:interest>
+    <hf:note>Open 9:30 AM–5:30 PM (Note: tombs are walled inside the park, so outside drive-by won't show much)</hf:note>
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</hf:fee>
+    <hf:closedOn>Friday</hf:closedOn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/MeccaMasjidLaadBazaar">
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hf:hours>
+    <hf:note>By walk; Masjid open 4 AM–9:30 PM (strict modest dress code)</hf:note>
+    <hf:interest>religion</hf:interest>
+    <hf:interest>shopping</hf:interest>
+    <hf:interest>history</hf:interest>
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</hf:fee>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/VegetableBiryani">
+    <hf:spiceLevel>medium</hf:spiceLevel>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#CorbansDryWhiteRiesling"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#CongressSpringsSemillon"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#BancroftChardonnay"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Dish"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hf:richness>rich</hf:richness>
+    <hf:diet>vegetarian</hf:diet>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/diet">
+    <rdfs:domain rdf:resource="https://example.org/hydfood/Dish"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/spiceLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/hydfood/Dish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/pairsWith">
+    <rdfs:domain rdf:resource="https://example.org/hydfood/Dish"/>
+    <rdfs:range rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#Wine"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/note">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/hydfood/Attraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/ChowmahallaPalace">
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</hf:hours>
+    <hf:interest>history</hf:interest>
+    <hf:interest>architecture</hf:interest>
+    <hf:note>Open 10 AM–5 PM; +₹50 mobile camera fee</hf:note>
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</hf:fee>
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <hf:closedOn>Friday</hf:closedOn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/Attraction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/hasAttraction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:range rdf:resource="https://example.org/hydfood/Attraction"/>
+    <rdfs:domain rdf:resource="https://example.org/hydfood/City"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/Haleem">
+    <hf:diet>non-vegetarian</hf:diet>
+    <hf:richness>rich</hf:richness>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Dish"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#BancroftChardonnay"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#CorbansDryWhiteRiesling"/>
+    <hf:pairsWith rdf:resource="http://www.w3.org/TR/2003/PR-owl-guide-20031209/wine#CongressSpringsSemillon"/>
+    <hf:spiceLevel>medium</hf:spiceLevel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/Charminar">
+    <hf:interest>history</hf:interest>
+    <hf:interest>architecture</hf:interest>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://example.org/hydfood/Attraction"/>
+    <hf:hours rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hf:hours>
+    <hf:note>Monument entry 9 AM–5:30 PM (₹20 online / ₹25 offline)</hf:note>
+    <hf:fee rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</hf:fee>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/City">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/hours">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/hydfood/Attraction"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/hydfood/Dish">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+</rdf:RDF>
