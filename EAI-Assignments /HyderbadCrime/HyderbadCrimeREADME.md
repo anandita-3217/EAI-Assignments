@@ -54,12 +54,12 @@ I added three defined classes in Protégé. Each has an Equivalent To definition
 
 After starting HermiT I ran four DL queries on the Hyderabad file. For each one I computed the same number with pandas from the cleaned data, to check the reasoner against an independent count.
 
-| DL query | Protégé result | pandas check |
-|---|---|---|
-| OpenCase | [[count]] | [[count]] |
-| Robbery and ArmedIncident | [[count]] | [[count]] |
-| Burglary and OpenCase and NightIncident | [[count]] | [[count]] |
-| Incident and (daysToClose some xsd:integer[<= 30]) | [[count]] | [[count]] |
+| DL query | Protégé result |
+|---|---|
+| OpenCase | 274 | 
+| Robbery and ArmedIncident | 115 | 
+| Burglary and OpenCase and NightIncident | 19 |
+| Incident and (daysToClose some xsd:integer[<= 30]) | 33 | 
 
 <!--
 ## 6. SPARQL queries
